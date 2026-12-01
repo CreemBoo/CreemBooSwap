@@ -1,0 +1,13 @@
+name: AttributeSwapWindow
+version: 1.1.0-26.3
+main: me.parriao.asw.bukkit.AttributeSwapWindowBukkit
+api-version: '26.3'
+folia-supported: true
+description: Preserves combat attributes briefly when changing held items.
+commands:
+  aswap:
+    description: Configure Attribute Swap Window
+    usage: /aswap <status|window|on|off|reload|paperfix>
+permissions:
+  aswap.admin:
+    default: op
